@@ -180,8 +180,7 @@ Measured during development on a small test group:
 
 **Guide:** Prof. Roma Kudale, Assistant Professor, Dept. of AI & DS, CMRIT
 
-**Institution:** CMR Institute of Technology, Bengaluru, affiliated to Visvesvaraya Technological University (VTU), Belagavi
-
+**Institution:** CMR Institute of Technology, Bengaluru, affiliated to Visvesvaraya Technological University (VTU).
 ---
 
 <p align="center">Made by students, for students.</p>

@@ -1,4 +1,4 @@
-#Syllab AI
+# Syllab AI - Your Syllabus. Understood
 
 **A Syllabus-Aligned AI Learning and Exam-Preparation Platform**
 
